@@ -8,8 +8,8 @@ export type Devices = 1 | 2 | 3 | 4;
 export type Months = 1 | 3 | 6 | 12;
 
 export const offer = {
-  whatsapp: "212710141872",
-  whatsappDisplay: "+212 710 141 872",
+  whatsapp: "212707711512",
+  whatsappDisplay: "+212 707 711 512",
   channels: 45000,
   vod: 120000,
   quality: "4K Ultra HD, Full HD e HD",
