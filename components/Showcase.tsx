@@ -9,7 +9,7 @@ export function FactsGrid() {
     { label: "Filmes e séries", value: facts.vod.replace(" filmes e séries", "") },
     { label: "Qualidade", value: "Até 4K" },
     { label: "Preço", value: `Desde ${formatEuro(lowestMonthly)}/mês` },
-    { label: "Dispositivos", value: "1 a 4 em simultâneo" },
+    { label: "Dispositivos", value: "1 a 3 em simultâneo" },
     { label: "Teste grátis", value: `${offer.trialHours} horas` },
     { label: "Fidelização", value: "Nenhuma" },
     { label: "Apoio", value: offer.support },

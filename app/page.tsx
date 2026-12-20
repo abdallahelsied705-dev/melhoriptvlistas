@@ -236,7 +236,7 @@ export default function HomePage() {
               <tbody>
                 <tr><th scope="row">Duração</th><td>Depende do contrato</td><td>Planos de 1 a 12 meses, sem fidelização</td></tr>
                 <tr><th scope="row">Canais</th><td>Dependem do pacote escolhido</td><td>Consulta as categorias antes do teste</td></tr>
-                <tr><th scope="row">Ecrãs</th><td>Confirma no teu pacote</td><td>Escolhe 1 a 4 em simultâneo</td></tr>
+                <tr><th scope="row">Ecrãs</th><td>Confirma no teu pacote</td><td>Escolhe 1 a 3 em simultâneo</td></tr>
                 <tr><th scope="row">Fora de casa</th><td>Verifica as condições da app</td><td>Testa na tua ligação e no teu dispositivo</td></tr>
               </tbody>
             </table>

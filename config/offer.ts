@@ -1,10 +1,10 @@
 /**
  * Fonte única dos factos comerciais. Qualquer número mostrado no site
  * (canais, preços, teste, dispositivos) vem daqui — altera só este ficheiro.
- * Preços por duração e dispositivo iguais à tabela do iptvbr.pt (setembro 2026).
+ * Preços por duração e dispositivo iguais à tabela do goldengateiptv.pt (em vigor desde 13/12/2026).
  */
 
-export type Devices = 1 | 2 | 3 | 4;
+export type Devices = 1 | 2 | 3;
 export type Months = 1 | 3 | 6 | 12;
 
 export const offer = {
@@ -15,14 +15,13 @@ export const offer = {
   quality: "4K Ultra HD, Full HD e HD",
   support: "24/7 em português",
   trialHours: 24,
-  devices: [1, 2, 3, 4] as Devices[],
+  devices: [1, 2, 3] as Devices[],
   months: [1, 3, 6, 12] as Months[],
   /** Preço total em euros por dispositivos em simultâneo e duração. */
   prices: {
-    1: { 1: 12.99, 3: 22.99, 6: 34.99, 12: 49.99 },
-    2: { 1: 19.99, 3: 36.99, 6: 54.99, 12: 74.99 },
-    3: { 1: 26.99, 3: 47.99, 6: 69.99, 12: 94.99 },
-    4: { 1: 32.99, 3: 57.99, 6: 84.99, 12: 114.99 },
+    1: { 1: 15, 3: 32, 6: 42, 12: 62 },
+    2: { 1: 25, 3: 47, 6: 67, 12: 94 },
+    3: { 1: 35, 3: 80, 6: 90, 12: 150 },
   } as Record<Devices, Record<Months, number>>,
   features: [
     "Qualidade até 4K Ultra HD",

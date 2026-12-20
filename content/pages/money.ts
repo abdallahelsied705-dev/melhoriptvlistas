@@ -1,7 +1,7 @@
 import { facts, formatEuro, lowestMonthly, lowestPrice, offer, priceFor } from "@/config/offer";
 import type { Page } from "@/content/types";
 
-const updated = "2026-09-25";
+const updated = "2026-12-21";
 
 export const moneyPages: Page[] = [
   {
@@ -9,10 +9,10 @@ export const moneyPages: Page[] = [
     kind: "money",
     nav: "Preços",
     keyword: "preços iptv portugal",
-    seoTitle: "Preços IPTV Portugal 2026: Planos desde 12,99€ | Tabela",
-    description: `Preços IPTV em Portugal sem fidelização: 1, 3, 6 ou 12 meses, de 1 a 4 dispositivos. Plano anual ${facts.fromMonthly}. Vê a tabela completa.`,
+    seoTitle: "Preços IPTV Portugal 2026: Planos desde 15€ | Tabela",
+    description: `Preços IPTV em Portugal sem fidelização: 1, 3, 6 ou 12 meses, de 1 a 3 dispositivos. Plano anual ${facts.fromMonthly}. Vê a tabela completa.`,
     eyebrow: "Planos e preços",
-    h1: "Preços IPTV em Portugal: planos de 1 a 12 meses, até 4 dispositivos",
+    h1: "Preços IPTV em Portugal: planos de 1 a 12 meses, até 3 dispositivos",
     summary: `Um plano de IPTV custa ${formatEuro(lowestPrice)} por 1 mês e ${formatEuro(priceFor(1, 12))} por 12 meses (cerca de ${formatEuro(lowestMonthly)} por mês) para 1 dispositivo. Todos os planos incluem ${facts.channels}, ${facts.vod}, guia TV e apoio ${offer.support}, sem fidelização. O preço depende da duração e dos dispositivos em simultâneo.`,
     updated,
     blocks: [
@@ -27,7 +27,7 @@ export const moneyPages: Page[] = [
       {
         t: "table",
         caption: "Preço total em euros por duração e número de dispositivos em simultâneo",
-        head: ["Duração", "1 dispositivo", "2 dispositivos", "3 dispositivos", "4 dispositivos"],
+        head: ["Duração", ...offer.devices.map((d) => (d === 1 ? "1 dispositivo" : `${d} dispositivos`))],
         rows: offer.months.map((m) => [
           m === 1 ? "1 mês" : `${m} meses`,
           ...offer.devices.map((d) => formatEuro(priceFor(d, m))),

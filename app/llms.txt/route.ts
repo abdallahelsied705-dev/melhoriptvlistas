@@ -29,7 +29,7 @@ ${siteConfig.name} (${siteConfig.domain}) é um serviço de IPTV para Portugal e
 - Filmes e séries a pedido: +${formatCount(offer.vod)}
 - Qualidade: ${offer.quality}
 - Guia TV (EPG) e Catch-Up: sim
-- Dispositivos em simultâneo: 1 a 4, conforme o plano
+- Dispositivos em simultâneo: 1 a 3, conforme o plano
 - Teste grátis: ${offer.trialHours} horas, sem cartão, pedido pelo WhatsApp
 - Fidelização: nenhuma (planos de 1, 3, 6 ou 12 meses, sem renovação automática)
 - Apoio: ${offer.support}

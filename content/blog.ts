@@ -12,7 +12,7 @@ export const articles: Article[] = [
     description: "Quanto custa IPTV em Portugal: preços mensais e anuais, custo por ecrã, custos escondidos (apps, equipamento) e comparação com a TV do operador.",
     eyebrow: "Preços",
     h1: "Quanto custa IPTV em Portugal em 2026?",
-    summary: `Os nossos planos começam em ${formatEuro(priceFor(1, 1))} por 1 mês, ${formatEuro(priceFor(1, 3))} por 3 meses, ${formatEuro(priceFor(1, 6))} por 6 meses e ${formatEuro(priceFor(1, 12))} por 12 meses (cerca de ${formatEuro(monthlyFor(1, 12))}/mês) para 1 dispositivo. Podes escolher até 4 dispositivos em simultâneo. A isto podes somar o equipamento e, em algumas apps, uma ativação paga ao programador.`,
+    summary: `Os nossos planos começam em ${formatEuro(priceFor(1, 1))} por 1 mês, ${formatEuro(priceFor(1, 3))} por 3 meses, ${formatEuro(priceFor(1, 6))} por 6 meses e ${formatEuro(priceFor(1, 12))} por 12 meses (cerca de ${formatEuro(monthlyFor(1, 12))}/mês) para 1 dispositivo. Podes escolher até 3 dispositivos em simultâneo. A isto podes somar o equipamento e, em algumas apps, uma ativação paga ao programador.`,
     blocks: [
       { t: "h2", text: "Preço por duração" },
       {
@@ -23,7 +23,7 @@ export const articles: Article[] = [
       },
       { t: "p", text: "Compara o preço total, a duração e o número de dispositivos em simultâneo que precisas." },
       { t: "h2", text: "Preço por número de ecrãs" },
-      { t: "p", text: `Se várias pessoas veem ao mesmo tempo, escolhe o número de dispositivos pretendido. Por exemplo, 3 meses para 2 dispositivos custam ${formatEuro(priceFor(2, 3))} e 12 meses para 4 dispositivos custam ${formatEuro(priceFor(4, 12))}. Vê a tabela completa em [preços](/precos).` },
+      { t: "p", text: `Se várias pessoas veem ao mesmo tempo, escolhe o número de dispositivos pretendido. Por exemplo, 3 meses para 2 dispositivos custam ${formatEuro(priceFor(2, 3))} e 12 meses para 3 dispositivos custam ${formatEuro(priceFor(3, 12))}. Vê a tabela completa em [preços](/precos).` },
       { t: "h2", text: "Custos que muitas pessoas esquecem" },
       {
         t: "ul",
@@ -132,10 +132,10 @@ export const articles: Article[] = [
     updated: "2026-09-27",
     keyword: "iptv varios dispositivos",
     seoTitle: "IPTV em Vários Dispositivos: Como Funciona e Quanto Custa",
-    description: "Como usar IPTV em várias TVs e telemóveis: diferença entre instalar e ver em simultâneo, que plano escolher e preços de 1 a 4 dispositivos.",
+    description: "Como usar IPTV em várias TVs e telemóveis: diferença entre instalar e ver em simultâneo, que plano escolher e preços de 1 a 3 dispositivos.",
     eyebrow: "Guias",
     h1: "IPTV em vários dispositivos: como funciona",
-    summary: `Podes instalar a app IPTV em quantos equipamentos quiseres; o que o plano limita é o número de ecrãs a ver ao mesmo tempo. Podes escolher de 1 a 4 dispositivos para qualquer duração. Por exemplo, 3 meses com 2 dispositivos custam ${formatEuro(priceFor(2, 3))} e 12 meses com 4 custam ${formatEuro(priceFor(4, 12))}.`,
+    summary: `Podes instalar a app IPTV em quantos equipamentos quiseres; o que o plano limita é o número de ecrãs a ver ao mesmo tempo. Podes escolher de 1 a 3 dispositivos para qualquer duração. Por exemplo, 3 meses com 2 dispositivos custam ${formatEuro(priceFor(2, 3))} e 12 meses com 3 custam ${formatEuro(priceFor(3, 12))}.`,
     blocks: [
       { t: "h2", text: "Instalar ≠ ver em simultâneo" },
       { t: "p", text: "Podes ter a app na TV da sala, na do quarto e no telemóvel. Se só uma estiver a ver de cada vez, basta 1 dispositivo. Se duas estiverem ligadas ao mesmo tempo, precisas de 2." },
@@ -146,8 +146,7 @@ export const articles: Article[] = [
         rows: [
           ["Uma pessoa, uma TV", "1 dispositivo"],
           ["Casal que vê em TVs diferentes", "2 dispositivos"],
-          ["Família com crianças", "3 dispositivos"],
-          ["Casa grande ou segunda habitação", "4 dispositivos"],
+          ["Família ou casa com várias TVs", "3 dispositivos"],
         ],
       },
       { t: "h2", text: "Preços por 12 meses" },

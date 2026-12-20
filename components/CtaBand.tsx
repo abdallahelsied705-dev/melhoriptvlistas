@@ -9,7 +9,7 @@ export function CtaBand({ kind }: { kind: "trial" | "pricing" }) {
       <aside className="cta-band">
         <div>
           <p className="cta-title">Planos desde {formatEuro(lowestMonthly)}/mês, sem fidelização</p>
-          <p>{facts.channels}, {facts.vod} e apoio {offer.support}. De 1 a 4 dispositivos.</p>
+          <p>{facts.channels}, {facts.vod} e apoio {offer.support}. De 1 a 3 dispositivos.</p>
         </div>
         <Link className="button button-signal" href="/precos">Ver preços <Icon name="arrow" size={18} /></Link>
       </aside>

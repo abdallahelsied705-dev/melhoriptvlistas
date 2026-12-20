@@ -8,7 +8,7 @@ const updated = "2026-09-25";
 export const generalFaq: Faq[] = [
   { q: "O que é IPTV?", a: "IPTV (Internet Protocol Television) é televisão transmitida pela internet em vez de antena, cabo ou satélite. Vês os canais através de uma app na Smart TV, num Fire TV Stick, numa box Android, no telemóvel ou no computador." },
   { q: "Quantos canais tem a lista?", a: `${facts.channels} em direto de Portugal e de dezenas de países, mais ${facts.vod} a pedido, em qualidade até 4K.` },
-  { q: "Quanto custa?", a: `Desde ${formatEuro(lowestPrice)} por 1 mês, ou cerca de ${formatEuro(lowestMonthly)} por mês no plano de 12 meses, para 1 dispositivo. Há opções para até 4 dispositivos em simultâneo.` },
+  { q: "Quanto custa?", a: `Desde ${formatEuro(lowestPrice)} por 1 mês, ou cerca de ${formatEuro(lowestMonthly)} por mês no plano de 12 meses, para 1 dispositivo. Há opções para até 3 dispositivos em simultâneo.` },
   { q: "Posso testar antes de pagar?", a: `Sim. O teste grátis de ${offer.trialHours} horas é pedido pelo WhatsApp e não exige cartão nem pagamento.` },
   { q: "Há fidelização?", a: "Não. Pagas o período que escolhes (1, 3, 6 ou 12 meses) e decides no fim se renovas." },
   { q: "Em que equipamentos funciona?", a: "Smart TV Samsung e LG, Android TV e Google TV, Fire TV Stick, box Android, iPhone, iPad, Apple TV, telemóveis Android e computadores Windows e Mac." },
@@ -16,7 +16,7 @@ export const generalFaq: Faq[] = [
   { q: "Como pago?", a: "Escolhes o plano no site, o WhatsApp abre com o pedido e a equipa de apoio envia-te o link de pagamento. Depois recebes os dados de acesso." },
   { q: "Como recebo a lista?", a: "Pelo WhatsApp, em formato Xtream Codes (servidor, utilizador, palavra-passe) e/ou link M3U, com indicação da app mais adequada ao teu equipamento." },
   { q: "Funciona fora de Portugal?", a: "Sim. O serviço funciona em qualquer país com uma boa ligação à internet — útil para quem vive ou viaja no estrangeiro." },
-  { q: "Posso usar em vários dispositivos?", a: "Podes instalar em quantos quiseres; o plano define quantos podem ver ao mesmo tempo (de 1 a 4)." },
+  { q: "Posso usar em vários dispositivos?", a: "Podes instalar em quantos quiseres; o plano define quantos podem ver ao mesmo tempo (de 1 a 3)." },
   { q: "Tem guia TV e Catch-Up?", a: "Sim. As apps mostram o guia TV (EPG) e, nos canais com Catch-Up, podes ver programas que já passaram." },
 ];
 
@@ -30,7 +30,7 @@ export const trustPages: Page[] = [
     description: "Respostas diretas sobre IPTV em Portugal: preço, canais, teste grátis, equipamentos, internet necessária, pagamento, fidelização e apoio.",
     eyebrow: "FAQ",
     h1: "Perguntas frequentes sobre IPTV",
-    summary: `Respostas curtas às dúvidas mais comuns: o serviço tem ${facts.channels} e ${facts.vod}, planos de 1 a 12 meses para 1 a 4 dispositivos sem fidelização, teste grátis de ${offer.trialHours} horas pelo WhatsApp e apoio ${offer.support}.`,
+    summary: `Respostas curtas às dúvidas mais comuns: o serviço tem ${facts.channels} e ${facts.vod}, planos de 1 a 12 meses para 1 a 3 dispositivos sem fidelização, teste grátis de ${offer.trialHours} horas pelo WhatsApp e apoio ${offer.support}.`,
     updated,
     blocks: [{ t: "cta", kind: "trial" }],
     faq: generalFaq,
